@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.jpg" alt="喝雨水梗：参考图变成喝雨水定妆照" width="100%">
+<img src="assets/hero.jpg" alt="喝雨水梗：韩立参考图变成喝雨水定妆照" width="100%">
 
 # 喝雨水梗 · rain-drink-meme
 
@@ -110,7 +110,7 @@ bash scripts/finish.sh 成片.mp4 台词.srt 输出.mp4
 
 | 画风 | 脸 | 还是同一个角色 | 要注意 |
 |---|---|---|---|
-| 写实 OC（首图） | ✅ | 麻花辫、项圈、上衣、臂环都在 | 刘海的粉色挑染丢了 |
+| 写实 OC | ✅ | 麻花辫、项圈、上衣、臂环都在 | 刘海的粉色挑染丢了 |
 | 90 年代动漫男 | ✅ | 耳机、条纹衬衫、领带都在 | 嘴里的烟会被去掉（正常） |
 | 90 年代动漫眼镜女 | ✅ | 眼镜还戴着 | — |
 | 水粉画黑猫 | ✅ | 头巾保住了 | 画风被拉向 3D |
@@ -175,4 +175,4 @@ It guides the agent through: two reference images → an expression still for ea
 
 ## License
 
-[MIT](LICENSE)：只覆盖本仓库自己写的内容。引用的原帖版权归原作者，首图人物为作者自己的原创角色。
+[MIT](LICENSE)：只覆盖本仓库自己写的内容。引用的原帖版权归原作者；首图和成片示例里的韩立、银月出自《凡人修仙传》，角色版权归原作方，这里只作二创示例。
