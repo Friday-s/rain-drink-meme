@@ -53,19 +53,7 @@ git clone https://github.com/Friday-s/rain-drink-meme ~/.claude/skills/rain-drin
 
 ## 流程
 
-```mermaid
-flowchart TB
-    subgraph S1[" ① 定妆（便宜，可多试） "]
-        direction LR
-        A[两张角色参考图] --> B[喝雨水定妆照] --> G1{你确认定妆照}
-        G1 -- 不对，重出 --> B
-    end
-    subgraph S2[" ② 制作（视频最贵，确认后才跑） "]
-        direction LR
-        C[按爆款骨架写台词] --> G2{你确认台词} --> D{选拍法} --> E[30 秒视频] --> F[字幕 + 响度 + 文案]
-    end
-    G1 -- 可以 --> C
-```
+<img src="assets/flow.png" alt="流程：参考图 → 定妆照 → 你确认 → 台词 → 你确认 → 选拍法 → 30 秒视频 → 字幕和文案" width="100%">
 
 **定妆照不确认，不做视频。** 视频最贵，人物长什么样、脸怪到什么程度全看定妆照，所以这一步卡死。
 
@@ -170,7 +158,8 @@ rain-drink-meme/
 ├── scripts/
 │   └── finish.sh                   烧字幕 + 统一响度
 └── assets/
-    └── hero.jpg                    首图
+    ├── hero.jpg                    首图
+    └── flow.png                    流程图
 ```
 
 ## 致谢
